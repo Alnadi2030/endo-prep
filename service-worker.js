@@ -1,6 +1,6 @@
 // Bump VERSION whenever questions.json or app files change, so phones get the update.
-const VERSION = 'endo-prep-v6';
-const FILES = ['./','./index.html','./styles.css','./app.js','./questions.json','./manifest.json',
+const VERSION = 'endo-prep-v7';
+const FILES = ['./','./index.html','./styles.css','./app.js','./charts.js','./questions.json','./manifest.json',
   './icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
